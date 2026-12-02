@@ -229,6 +229,11 @@ def test_get_iam_actions(policy_document_not_principal):
         "iam:DeleteUserPermissionsBoundary",
         "iam:DeleteUserPolicy",
         "iam:DeleteVirtualMFADevice",
+        "iam:DeleteWorkloadIdentityProvider",
+        "iam:DeleteWorkloadIdentityProviderOutboundSigner",
+        "iam:DeleteWorkloadIdentityProviderResourcePolicy",
+        "iam:DeleteWorkloadIdentityTemplate",
+        "iam:DeleteWorkloadIdentityTemplateAttestationPolicy",
     ]
 
     assert policy_document_not_principal.get_iam_actions() == correct_list
@@ -260,6 +265,11 @@ def test_get_allowed_actions(policy_document_not_principal):
         "iam:DeleteUserPermissionsBoundary",
         "iam:DeleteUserPolicy",
         "iam:DeleteVirtualMFADevice",
+        "iam:DeleteWorkloadIdentityProvider",
+        "iam:DeleteWorkloadIdentityProviderOutboundSigner",
+        "iam:DeleteWorkloadIdentityProviderResourcePolicy",
+        "iam:DeleteWorkloadIdentityTemplate",
+        "iam:DeleteWorkloadIdentityTemplateAttestationPolicy",
         "s3:GetObject",
         "s3:GetObjectAcl",
         "s3:GetObjectAnnotation",
